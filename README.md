@@ -1,6 +1,6 @@
 ## Hey 👋 I'm Abdo
 
-**Web Designer & Developer**
+**Designer & Developer**
 
 I design interfaces, write code, break things, fix them, and do it all over again. Usually tweaking pixels or fighting with CSS.
 
@@ -31,6 +31,6 @@ I design interfaces, write code, break things, fix them, and do it all over agai
 ## 📊 Github Overview
   
 <div>
-<img height="180em" alt="Github top language" src="https://github-readme-stats-virid-theta.vercel.app/api/top-langs/?username=x0aa7i&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact"/>
-<img height="180em" alt="Github Stats" src="https://github-readme-stats-virid-theta.vercel.app/api?username=x0aa7i&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" />
+<img height="180em" alt="Github top language" src="https://github-readme-stats-virid-theta.vercel.app/api/top-langs/?username=labxdo&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact"/>
+<img height="180em" alt="Github Stats" src="https://github-readme-stats-virid-theta.vercel.app/api?username=labxdo&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" />
 </div>
