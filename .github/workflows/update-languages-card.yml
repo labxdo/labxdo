@@ -1,0 +1,39 @@
+name: Update languages card
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=labxdo&layout=compact&hide_border=true&hide_title=true&theme=transparent&text_color=7d8590&langs_count=6&card_width=450&disable_animations=true
+          path: profile/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+
+      - name: Arrange card
+        run: python3 .github/scripts/arrange-languages-card.py profile/top-langs.svg
+
+      - name: Commit card
+        run: |
+          git add profile/top-langs.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update languages card"
+          git push
