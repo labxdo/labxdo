@@ -2,7 +2,7 @@
 
 **Designer & Developer**
 
-I design interfaces, write code, break things, fix them, and do it all over again. Usually tweaking pixels or fighting with CSS.
+I design interfaces, write code, break things, fix them, and do it all over again. Not always in that order.
 
 **Currently:**
 
